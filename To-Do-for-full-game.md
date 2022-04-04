@@ -2,14 +2,30 @@ To do
 
 * fix save code problem
 
+* make new area 
+
+*make melee enemy 
+* make melee enemy art 
+* make melee enemy movement
+* make melee enemy attack 
+
+* make ranged enemy 
+* make ranged enemy art 
+* make ranged enemy movement
+* make ranged enemy attack 
 
 
+
+
+each gun =
+ * make gun art
+* make gun attack
+* put in game
 
 
 
 Guns
 * make melee
-* make burst
 * make gun 1
 * make burst
 * make gun 3
